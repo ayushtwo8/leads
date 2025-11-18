@@ -37,7 +37,7 @@ interface ErrorWithStatus extends Error {
 }
 
 app.use((err: any, req: Request, res: Response, next: NextFunction) => {
-  console.log("🔥 MULTER / CLOUDINARY ERROR:");
+  console.log("Multer/cloudinary error :");
   console.log(err);
 
   console.log(process.env.CLOUDINARY_API_KEY)

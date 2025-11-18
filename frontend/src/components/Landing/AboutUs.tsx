@@ -1,7 +1,3 @@
-// ========================================
-// src/components/Landing/AboutUs.tsx
-// About Us Section with Image Grid
-// ========================================
 import React from 'react';
 
 const AboutUs: React.FC = () => {

@@ -24,7 +24,6 @@ console.log("FILE:", req.file);
     const { name, description } = req.body;
     console.log("reached 1")
     
-    // Cloudinary URL is automatically available in req.file.path
     const image = req.file ? req.file.path : '';
     
     if (!name || !description || !image) {

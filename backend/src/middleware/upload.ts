@@ -9,14 +9,14 @@ console.log("upload ts")
 const storage = new CloudinaryStorage({
   cloudinary: cloudinary,
   params: {
-    folder: 'portfolio', // Folder name in Cloudinary
+    folder: 'portfolio',
     allowed_formats: ['jpg', 'png', 'jpeg', 'gif', 'webp'],
     transformation: [{ 
       width: 450, 
       height: 350, 
-      crop: 'fill', // Auto crop to 450x350 (BONUS FEATURE!)
+      crop: 'fill', // auto crop to 450x350 
       quality: 'auto',
-      fetch_format: 'auto' // Auto WebP
+      fetch_format: 'auto'
     }]
   } as any
 });

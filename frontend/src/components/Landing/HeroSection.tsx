@@ -1,7 +1,3 @@
-// ========================================
-// src/components/Landing/HeroSection.tsx
-// Clean & Minimal - Consistent Typography
-// ========================================
 import React, { useState, type FormEvent, type ChangeEvent } from 'react';
 import { contactAPI } from '../../services/api';
 

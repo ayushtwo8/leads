@@ -45,7 +45,6 @@ const ProjectsSection: React.FC = () => {
             >
               <div className="aspect-video overflow-hidden">
                 <img 
-                  // Cloudinary URLs are complete - no need to prepend API URL
                   src={project.image} 
                   alt={project.name}
                   className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"

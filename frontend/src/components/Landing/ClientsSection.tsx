@@ -44,7 +44,6 @@ const ClientsSection: React.FC = () => {
             >
               <div className="mb-4 flex justify-center">
                 <img 
-                  // Cloudinary URLs are complete - no need to prepend API URL
                   src={client.image} 
                   alt={client.name}
                   className="h-16 w-16 rounded-full object-cover ring-2 ring-border"
