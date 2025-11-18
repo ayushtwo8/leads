@@ -28,6 +28,7 @@ const HeroSection: React.FC = () => {
       setFormData({ fullName: '', email: '', mobile: '', city: '' });
       setTimeout(() => setMessage(''), 5000);
     } catch (error) {
+        console.log(error);
       setMessage('Error submitting form. Please try again.');
     } finally {
       setIsSubmitting(false);
